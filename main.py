@@ -9,3 +9,7 @@ def home():
 @app.get("/health")
 def health():
     return {"status": "Application is running"}
+
+@app.get("/hello")
+def say_hello():
+    return {"message": "Hello from new branch!"}
